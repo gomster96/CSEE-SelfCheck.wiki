@@ -8,7 +8,7 @@
 
 ### 🚥 규칙
 - [Ground Rule]
-- [Naming Convention]
+- [Naming Convention](https://github.com/gomster96/CSEE-SelfCheck/wiki/Naming-Convention)
 - [Commit Rule](https://github.com/gomster96/CSEE-SelfCheck/wiki/Commit-Rule)
 - [Branch Rule](https://github.com/gomster96/CSEE-SelfCheck/wiki/Branch-Rule)
 ### 🤔 스프린트 회의
