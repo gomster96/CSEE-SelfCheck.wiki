@@ -1,7 +1,7 @@
 ### 📖 개발문서
 - [기술스택](https://github.com/gomster96/CSEE-SelfCheck/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 - [기능]
-- [기획서]
+- [기획서](https://www.figma.com/file/PWOrxikyK7YTAdcYR2YNtS/kimleean?node-id=0%3A1)
 - [백로그]
 - [API]
 - [ERD]
