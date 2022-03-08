@@ -1,5 +1,5 @@
 ### 📖 개발문서
-- [기술스택]
+- [기술스택](https://github.com/gomster96/CSEE-SelfCheck/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 - [기능]
 - [기획서]
 - [백로그]
