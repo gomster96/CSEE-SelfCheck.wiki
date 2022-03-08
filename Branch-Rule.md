@@ -9,4 +9,4 @@
 
 ## `[TYPE]/#[ISSUE]`
 이슈 번호에 해당하는 기능 개발을 위한 브랜치
-[TYPE]은 [Commit Rule](https://github.com/gomster96/HereTogether/wiki/Commit-Rule)을 따른다.
+[TYPE]은 [Commit Rule](https://github.com/gomster96/CSEE-SelfCheck/wiki/Commit-Rule)을 따른다.
