@@ -9,7 +9,7 @@
 ### 🚥 규칙
 - [Ground Rule]
 - [Naming Convention]
-- [Commit Rule]
+- [Commit Rule](https://github.com/gomster96/CSEE-SelfCheck/wiki/Commit-Rule)
 - [Branch Rule]
 ### 🤔 스프린트 회의
 
