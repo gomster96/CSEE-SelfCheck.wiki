@@ -3,7 +3,7 @@
 - [기능](https://github.com/gomster96/CSEE-SelfCheck/wiki/%EA%B8%B0%EB%8A%A5)
 - [기획서](https://www.figma.com/file/PWOrxikyK7YTAdcYR2YNtS/kimleean?node-id=0%3A1)
 - [백로그]
-- [API]
+- [API](https://github.com/gomster96/CSEE-SelfCheck/wiki/API-%EB%AA%85%EC%84%B8)
 - [ERD]
 
 ### 🚥 규칙
